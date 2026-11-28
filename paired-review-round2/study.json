@@ -1,0 +1,694 @@
+{
+  "id": "paired_video_study_20261128_codex_vibeframe_v2",
+  "version": "2.0",
+  "title": "成片盲评 · 第二轮",
+  "rubric_version": "task_flow_impact_av_0_to_4",
+  "rating_policy": "optional",
+  "review_config": {
+    "tasks_per_reviewer": 4,
+    "reviewers_per_pair": 2,
+    "preference_required": true,
+    "score_policy": "optional"
+  },
+  "collection": {
+    "endpoint": "https://script.google.com/macros/s/AKfycbzyhvHOPGqJlNj3OKeLJuA50auUWqvhe_1zQAHqiKAqpbf6fDtLGLJ3Kmt4mvzBmkb7Pg/exec",
+    "accepting_responses": true,
+    "pending_pair_ids": []
+  },
+  "assignments": {
+    "R09": [
+      {
+        "pair_id": "Q16",
+        "A": "clip_b6ba193e8175dc7c",
+        "B": "clip_56e7f54a34a54e62"
+      },
+      {
+        "pair_id": "Q10",
+        "A": "clip_e56fb340aba0692d",
+        "B": "clip_0c2c1b07438fa56c"
+      },
+      {
+        "pair_id": "Q02",
+        "A": "clip_9c65760393b4a7b0",
+        "B": "clip_b3be14194a9cc3c7"
+      },
+      {
+        "pair_id": "Q04",
+        "A": "clip_2d1cd5e774600de3",
+        "B": "clip_1d24a05cddaf662f"
+      }
+    ],
+    "R10": [
+      {
+        "pair_id": "Q15",
+        "A": "clip_8f9501a7428d0f8a",
+        "B": "clip_02fa8879f90750ae"
+      },
+      {
+        "pair_id": "Q16",
+        "A": "clip_56e7f54a34a54e62",
+        "B": "clip_b6ba193e8175dc7c"
+      },
+      {
+        "pair_id": "Q11",
+        "A": "clip_f605c5d736b48722",
+        "B": "clip_19764cec2762ee01"
+      },
+      {
+        "pair_id": "Q09",
+        "A": "clip_6a129efb0191886b",
+        "B": "clip_aa60c540e8deee01"
+      }
+    ],
+    "R11": [
+      {
+        "pair_id": "Q02",
+        "A": "clip_b3be14194a9cc3c7",
+        "B": "clip_9c65760393b4a7b0"
+      },
+      {
+        "pair_id": "Q07",
+        "A": "clip_3eef597f81d61619",
+        "B": "clip_1fad31df24b9a397"
+      },
+      {
+        "pair_id": "Q12",
+        "A": "clip_d3778eaec305c665",
+        "B": "clip_aa9135cf023f4716"
+      },
+      {
+        "pair_id": "Q14",
+        "A": "clip_e743bd2bbf21d8b3",
+        "B": "clip_76785b91624281ad"
+      }
+    ],
+    "R12": [
+      {
+        "pair_id": "Q13",
+        "A": "clip_ea798f8dd731f76c",
+        "B": "clip_ca29d69fad49f5b6"
+      },
+      {
+        "pair_id": "Q09",
+        "A": "clip_aa60c540e8deee01",
+        "B": "clip_6a129efb0191886b"
+      },
+      {
+        "pair_id": "Q03",
+        "A": "clip_a6ada3500a0b4527_recode",
+        "B": "clip_e05e7514763e557a_recode"
+      },
+      {
+        "pair_id": "Q12",
+        "A": "clip_aa9135cf023f4716",
+        "B": "clip_d3778eaec305c665"
+      }
+    ],
+    "R13": [
+      {
+        "pair_id": "Q05",
+        "A": "clip_e6ad3a0e9edf4214",
+        "B": "clip_80ce91f100ecbb2b"
+      },
+      {
+        "pair_id": "Q08",
+        "A": "clip_5df7872a32aacaae",
+        "B": "clip_5b6e85cdd4517b42"
+      },
+      {
+        "pair_id": "Q04",
+        "A": "clip_1d24a05cddaf662f",
+        "B": "clip_2d1cd5e774600de3"
+      },
+      {
+        "pair_id": "Q07",
+        "A": "clip_1fad31df24b9a397",
+        "B": "clip_3eef597f81d61619"
+      }
+    ],
+    "R14": [
+      {
+        "pair_id": "Q03",
+        "A": "clip_e05e7514763e557a_recode",
+        "B": "clip_a6ada3500a0b4527_recode"
+      },
+      {
+        "pair_id": "Q01",
+        "A": "clip_358cdaff8e22f9da",
+        "B": "clip_9828ae75cc3c1ed3"
+      },
+      {
+        "pair_id": "Q08",
+        "A": "clip_5b6e85cdd4517b42",
+        "B": "clip_5df7872a32aacaae"
+      },
+      {
+        "pair_id": "Q15",
+        "A": "clip_02fa8879f90750ae",
+        "B": "clip_8f9501a7428d0f8a"
+      }
+    ],
+    "R15": [
+      {
+        "pair_id": "Q14",
+        "A": "clip_76785b91624281ad",
+        "B": "clip_e743bd2bbf21d8b3"
+      },
+      {
+        "pair_id": "Q06",
+        "A": "clip_1c0a2ec4f05f3bd5",
+        "B": "clip_73fc28fb5d6ec9fa"
+      },
+      {
+        "pair_id": "Q05",
+        "A": "clip_80ce91f100ecbb2b",
+        "B": "clip_e6ad3a0e9edf4214"
+      },
+      {
+        "pair_id": "Q10",
+        "A": "clip_0c2c1b07438fa56c",
+        "B": "clip_e56fb340aba0692d"
+      }
+    ],
+    "R16": [
+      {
+        "pair_id": "Q06",
+        "A": "clip_73fc28fb5d6ec9fa",
+        "B": "clip_1c0a2ec4f05f3bd5"
+      },
+      {
+        "pair_id": "Q11",
+        "A": "clip_19764cec2762ee01",
+        "B": "clip_f605c5d736b48722"
+      },
+      {
+        "pair_id": "Q01",
+        "A": "clip_9828ae75cc3c1ed3",
+        "B": "clip_358cdaff8e22f9da"
+      },
+      {
+        "pair_id": "Q13",
+        "A": "clip_ca29d69fad49f5b6",
+        "B": "clip_ea798f8dd731f76c"
+      }
+    ]
+  },
+  "pairs": [
+    {
+      "id": "Q01",
+      "revision": 1,
+      "title": "人物冲突混剪",
+      "instruction": "请把提供的剧集素材剪成一段人物冲突混剪。先让人物身份和处境容易理解，再通过公开场合与私人时刻的对照逐步升级压力，保留能推动人物变化的对白或环境声。让提供的音乐从开头参与发展，在对白下适当降低，避免遮盖重要信息，只使用提供的素材。",
+      "instruction_summary": "请把提供的剧集素材剪成一段人物冲突混剪。",
+      "instruction_language": "zh-CN",
+      "instruction_note": "总体偏好必填。四项分数可选填，空白不按 0 分处理。",
+      "ready": true,
+      "clips": [
+        {
+          "id": "clip_358cdaff8e22f9da",
+          "media": {
+            "type": "video",
+            "url": "https://raw.githubusercontent.com/nenhang/phyedit-human-study/2ea9d7518b263d783ac878b2545b7ab93e26b840/clip_358cdaff8e22f9da.mp4"
+          },
+          "sha256": "9122aeaa2eb167c36f3fb0977a193a4e8893d402df3f9a5b359cfcc833bd3b74",
+          "duration_seconds": 209.4
+        },
+        {
+          "id": "clip_9828ae75cc3c1ed3",
+          "media": {
+            "type": "video",
+            "url": "https://raw.githubusercontent.com/nenhang/phyedit-human-study/2ea9d7518b263d783ac878b2545b7ab93e26b840/clip_9828ae75cc3c1ed3.mp4"
+          },
+          "sha256": "3c276cbd47a26a950cbf9e1e1a99091e6ec2c9b2ba27cd89afaefabd5aff7a7b",
+          "duration_seconds": 210.0
+        }
+      ],
+      "fingerprint": "0befa52329bed3426afdb9e8ffe702c14353c8142d75da98e002f1ba17c9603e"
+    },
+    {
+      "id": "Q02",
+      "revision": 1,
+      "title": "品牌人物故事片",
+      "instruction": "用提供的画面和声音剪出约 3 分 15 秒至 3 分 35 秒的品牌故事片。交叉呈现三位人物的处境、想要的改变、遇到的阻碍、继续行动和取得进展的过程，让三条线索在结尾呼应。保留完整、清楚的对白，用提供的两段音乐分别支持中段和收束。保持人物身份、时间和因果关系清楚，避免添加外部素材、合成旁白、变速和额外字幕。",
+      "instruction_summary": "用提供的画面和声音剪出约 3 分 15 秒至 3 分 35 秒的品牌故事片。",
+      "instruction_language": "zh-CN",
+      "instruction_note": "总体偏好必填。四项分数可选填，空白不按 0 分处理。",
+      "ready": true,
+      "clips": [
+        {
+          "id": "clip_b3be14194a9cc3c7",
+          "media": {
+            "type": "video",
+            "url": "https://raw.githubusercontent.com/nenhang/phyedit-human-study/2ea9d7518b263d783ac878b2545b7ab93e26b840/clip_b3be14194a9cc3c7.mp4"
+          },
+          "sha256": "92a0e861eff405cc2690346d9335e318f518a2de2f4843721bcca24d31333b6c",
+          "duration_seconds": 201.4
+        },
+        {
+          "id": "clip_9c65760393b4a7b0",
+          "media": {
+            "type": "video",
+            "url": "https://raw.githubusercontent.com/nenhang/phyedit-human-study/2ea9d7518b263d783ac878b2545b7ab93e26b840/clip_9c65760393b4a7b0.mp4"
+          },
+          "sha256": "6bdf039af7bed0148b632ff7e01fb90200912d8c12fd07cfccd3c741502ebabf",
+          "duration_seconds": 208.0
+        }
+      ],
+      "fingerprint": "822e01443724c1af24e0e1babda1fb058e03ecbc693fe09c3784d78bcd1fea77"
+    },
+    {
+      "id": "Q03",
+      "revision": 1,
+      "title": "科比告别赛集锦",
+      "instruction": "请把提供的完整比赛转播剪成一段科比最后一场比赛的故事化集锦。交代比赛场合和重要性，组织早期回合、困难、末段得分、关键攻防、观众与替补席反应、比赛结果和告别。让比分、比赛时间、进攻回合和前后因果尽量清楚，保留有用的现场解说和场馆声音，只使用提供的转播画面和声音。",
+      "instruction_summary": "请把提供的完整比赛转播剪成一段科比最后一场比赛的故事化集锦。",
+      "instruction_language": "zh-CN",
+      "instruction_note": "总体偏好必填。四项分数可选填，空白不按 0 分处理。",
+      "ready": true,
+      "clips": [
+        {
+          "id": "clip_a6ada3500a0b4527_recode",
+          "media": {
+            "type": "video",
+            "url": "https://raw.githubusercontent.com/nenhang/phyedit-human-study/2ea9d7518b263d783ac878b2545b7ab93e26b840/clip_a6ada3500a0b4527_recode.mp4"
+          },
+          "sha256": "92477a98e4424dff192e21aeb617c15429b0ae363836f361ab12f142808689e2",
+          "duration_seconds": 285.167
+        },
+        {
+          "id": "clip_e05e7514763e557a_recode",
+          "media": {
+            "type": "video",
+            "url": "https://raw.githubusercontent.com/nenhang/phyedit-human-study/2ea9d7518b263d783ac878b2545b7ab93e26b840/clip_e05e7514763e557a_recode.mp4"
+          },
+          "sha256": "5ab7e3f407ee9ed034f1f830b6a60a3df1c11bd2e6b52e4fdd3f884dace8343c",
+          "duration_seconds": 341.475
+        }
+      ],
+      "fingerprint": "d7fad0f984ec0c07d419e50dcbc669e5313e0ae3727abac9525cc961807bf7b4"
+    },
+    {
+      "id": "Q04",
+      "revision": 1,
+      "title": "成长主题叙事混剪",
+      "instruction": "从提供的节目素材剪一段约 3 分钟的成长主题短片。以完整的旁白或对话为主线，围绕人物和关系组织生活片段，让观众看到人物如何从日常经历走向反思或领悟。用一个具体的画面或想法收束，只使用提供的素材。",
+      "instruction_summary": "从提供的节目素材剪一段约 3 分钟的成长主题短片。",
+      "instruction_language": "zh-CN",
+      "instruction_note": "总体偏好必填。四项分数可选填，空白不按 0 分处理。",
+      "ready": true,
+      "clips": [
+        {
+          "id": "clip_1d24a05cddaf662f",
+          "media": {
+            "type": "video",
+            "url": "https://raw.githubusercontent.com/nenhang/phyedit-human-study/2ea9d7518b263d783ac878b2545b7ab93e26b840/clip_1d24a05cddaf662f.mp4"
+          },
+          "sha256": "2088d56e137cab9eac7dfad7ad3fb6b43518d1f90b97efbb60712ad48867f953",
+          "duration_seconds": 193.267
+        },
+        {
+          "id": "clip_2d1cd5e774600de3",
+          "media": {
+            "type": "video",
+            "url": "https://raw.githubusercontent.com/nenhang/phyedit-human-study/2ea9d7518b263d783ac878b2545b7ab93e26b840/clip_2d1cd5e774600de3.mp4"
+          },
+          "sha256": "ca38f5fc00056844b70b48684a862ec7acbb46c17a2ae8e9d865e1d59992fca6",
+          "duration_seconds": 183.72
+        }
+      ],
+      "fingerprint": "cf2ed9ac6f425ec57923550be2635d2781f6bdae7ca04a19340182086cd0055d"
+    },
+    {
+      "id": "Q05",
+      "revision": 1,
+      "title": "婚礼纪实片",
+      "instruction": "请把提供的多机位婚礼素材剪成一段连贯的婚礼纪实片。交代人物和地点，组织准备过程、仪式和有意义的说话或反应，让情绪逐步发展并有明确收束。使用提供的音乐和画面，只使用允许的素材。",
+      "instruction_summary": "请把提供的多机位婚礼素材剪成一段连贯的婚礼纪实片。",
+      "instruction_language": "zh-CN",
+      "instruction_note": "总体偏好必填。四项分数可选填，空白不按 0 分处理。",
+      "ready": true,
+      "clips": [
+        {
+          "id": "clip_80ce91f100ecbb2b",
+          "media": {
+            "type": "video",
+            "url": "https://raw.githubusercontent.com/nenhang/phyedit-human-study/2ea9d7518b263d783ac878b2545b7ab93e26b840/clip_80ce91f100ecbb2b.mp4"
+          },
+          "sha256": "caa274eecb9277819b20f08a7f1932e41460caf9460db09bc8aec22d03c7eb39",
+          "duration_seconds": 263.933
+        },
+        {
+          "id": "clip_e6ad3a0e9edf4214",
+          "media": {
+            "type": "video",
+            "url": "https://raw.githubusercontent.com/nenhang/phyedit-human-study/2ea9d7518b263d783ac878b2545b7ab93e26b840/clip_e6ad3a0e9edf4214.mp4"
+          },
+          "sha256": "96c2808772438e89ecda432c8c6d6cf3c0d4b5337148ea851cac761be74b8ff8",
+          "duration_seconds": 270.0
+        }
+      ],
+      "fingerprint": "1617d579ee2d2c42183924321d179ff7786ae922ba53d23b41f506a5dc2bf53d"
+    },
+    {
+      "id": "Q06",
+      "revision": 1,
+      "title": "工作室品牌宣传片",
+      "instruction": "把工作室素材剪成约 56 秒的宣传片。交代空间与人物，串起工作、协作、细节和生活片段，最后落到工作室的品牌身份。适合的非对白动作可做局部变速，但空间、人物和品牌细节应看得清楚。用提供的音乐和音效帮助动作和转场，只使用提供的素材。",
+      "instruction_summary": "把工作室素材剪成约 56 秒的宣传片。",
+      "instruction_language": "zh-CN",
+      "instruction_note": "总体偏好必填。四项分数可选填，空白不按 0 分处理。",
+      "ready": true,
+      "clips": [
+        {
+          "id": "clip_73fc28fb5d6ec9fa",
+          "media": {
+            "type": "video",
+            "url": "https://raw.githubusercontent.com/nenhang/phyedit-human-study/2ea9d7518b263d783ac878b2545b7ab93e26b840/clip_73fc28fb5d6ec9fa.mp4"
+          },
+          "sha256": "d9eaa44e77e313bc31832c178c3e59e6836e91dfaef738e26e497816c8ba5716",
+          "duration_seconds": 57.367
+        },
+        {
+          "id": "clip_1c0a2ec4f05f3bd5",
+          "media": {
+            "type": "video",
+            "url": "https://raw.githubusercontent.com/nenhang/phyedit-human-study/2ea9d7518b263d783ac878b2545b7ab93e26b840/clip_1c0a2ec4f05f3bd5.mp4"
+          },
+          "sha256": "caf527c156599ff6680a1ea13a07c041e6008b0d146c6786aea53abfbd172441",
+          "duration_seconds": 56.0
+        }
+      ],
+      "fingerprint": "8652d084e95eb511c50613d5a388078506e1875862dca34b3a28ec2ddc9dc394"
+    },
+    {
+      "id": "Q07",
+      "revision": 1,
+      "title": "雪山环保纪录片",
+      "instruction": "把雪山清理素材剪成约 3 分 52 秒的纪录短片。按提供的旁白顺序交代地点和问题，跟进清理行动与人物反应，最后收束情绪。完整保留旁白意思，避免重复、拉长或合成旁白。用提供的音乐、环境声和音效支持表达，照顾没有旁白的段落。",
+      "instruction_summary": "把雪山清理素材剪成约 3 分 52 秒的纪录短片。",
+      "instruction_language": "zh-CN",
+      "instruction_note": "总体偏好必填。四项分数可选填，空白不按 0 分处理。",
+      "ready": true,
+      "clips": [
+        {
+          "id": "clip_3eef597f81d61619",
+          "media": {
+            "type": "video",
+            "url": "https://raw.githubusercontent.com/nenhang/phyedit-human-study/2ea9d7518b263d783ac878b2545b7ab93e26b840/clip_3eef597f81d61619.mp4"
+          },
+          "sha256": "e1456ea44177feb855d3985e11cb934a82a64a82a84090a77eb6547a40347ffe",
+          "duration_seconds": 231.9
+        },
+        {
+          "id": "clip_1fad31df24b9a397",
+          "media": {
+            "type": "video",
+            "url": "https://raw.githubusercontent.com/nenhang/phyedit-human-study/2ea9d7518b263d783ac878b2545b7ab93e26b840/clip_1fad31df24b9a397.mp4"
+          },
+          "sha256": "3dcc8262a08bac689e336be908e1b53e0a72d07abe2f2817d5222b34db3ede24",
+          "duration_seconds": 232.0
+        }
+      ],
+      "fingerprint": "910732bd9b1251f98ed748fd953e352fc28b5c8bc87f874cf81340037386ec06"
+    },
+    {
+      "id": "Q08",
+      "revision": 1,
+      "title": "金堂旅行片",
+      "instruction": "用提供的素材剪一段约 3 分半的金堂旅行片。让观众了解地点与氛围，沿着一天的行程或可理解的地点变化组织风景、文化、食物和城镇片段，适当变化景别和运动，最后有明确收束。用音乐、环境声和音效帮助观众感受地点与行动。",
+      "instruction_summary": "用提供的素材剪一段约 3 分半的金堂旅行片。",
+      "instruction_language": "zh-CN",
+      "instruction_note": "总体偏好必填。四项分数可选填，空白不按 0 分处理。",
+      "ready": true,
+      "clips": [
+        {
+          "id": "clip_5df7872a32aacaae",
+          "media": {
+            "type": "video",
+            "url": "https://raw.githubusercontent.com/nenhang/phyedit-human-study/2ea9d7518b263d783ac878b2545b7ab93e26b840/clip_5df7872a32aacaae.mp4"
+          },
+          "sha256": "c1f8fd5ad071df034222b232fdd98ef95439f1bcabac2047cf0ad008f524050e",
+          "duration_seconds": 210.134
+        },
+        {
+          "id": "clip_5b6e85cdd4517b42",
+          "media": {
+            "type": "video",
+            "url": "https://raw.githubusercontent.com/nenhang/phyedit-human-study/2ea9d7518b263d783ac878b2545b7ab93e26b840/clip_5b6e85cdd4517b42.mp4"
+          },
+          "sha256": "dbcf820013b95e806b8d99be1b1e2d07381c0e3cf0c73398a135b4cc5a85f42f",
+          "duration_seconds": 210.0
+        }
+      ],
+      "fingerprint": "57af198398bf2e695ed53eb18b0ffc1271532ae285b4a27b0fe6f899fe97fc83"
+    },
+    {
+      "id": "Q09",
+      "revision": 1,
+      "title": "《心门》剧情短片",
+      "instruction": "把提供的多条拍摄素材剪成约三分钟的剧情短片。先交代囚犯面临的指控和相关人物，再用童年或身份回忆串起关键选择、家庭危机及认出对方的时刻，最后回到当下或给出明确收束。保留清楚的对白和反应，用音乐和音效帮助控制悬念与转折。观众应能凭成片理解这些线索。",
+      "instruction_summary": "把提供的多条拍摄素材剪成约三分钟的剧情短片。",
+      "instruction_language": "zh-CN",
+      "instruction_note": "总体偏好必填。四项分数可选填，空白不按 0 分处理。",
+      "ready": true,
+      "clips": [
+        {
+          "id": "clip_6a129efb0191886b",
+          "media": {
+            "type": "video",
+            "url": "https://raw.githubusercontent.com/nenhang/phyedit-human-study/2ea9d7518b263d783ac878b2545b7ab93e26b840/clip_6a129efb0191886b.mp4"
+          },
+          "sha256": "f26d7bd2c6364ed306cead5da7a9fd70480e58b59a74880718958ee3b5dc7260",
+          "duration_seconds": 170.767
+        },
+        {
+          "id": "clip_aa60c540e8deee01",
+          "media": {
+            "type": "video",
+            "url": "https://raw.githubusercontent.com/nenhang/phyedit-human-study/2ea9d7518b263d783ac878b2545b7ab93e26b840/clip_aa60c540e8deee01.mp4"
+          },
+          "sha256": "984978e84841e3f70859344d5d270b188e1938655e5ed1b28d96598efa17a0c0",
+          "duration_seconds": 180.08
+        }
+      ],
+      "fingerprint": "87a7ce084899fdcc1172ee89c7e0bb051cb25b64b158ec66641b24f52f2e8908"
+    },
+    {
+      "id": "Q10",
+      "revision": 1,
+      "title": "《非正式会谈》喜剧集锦",
+      "instruction": "从提供的节目里剪一段约 4–6 分钟的喜剧集锦，围绕是否该征求长子女对二胎的意见，从不同家庭对兄弟姐妹的期待、经历和责任谈到亲情与矛盾。保留铺垫、笑点和有用反应，让语义、说话者和对话发展清楚，最后收在一个温暖或反思性的观点。只使用原节目画面和声音。",
+      "instruction_summary": "从提供的节目里剪一段约 4–6 分钟的喜剧集锦，围绕是否该征求长子女对二胎的意见，从不同家庭对兄弟姐妹的期待、经历和责任谈到亲情与矛盾。",
+      "instruction_language": "zh-CN",
+      "instruction_note": "总体偏好必填。四项分数可选填，空白不按 0 分处理。",
+      "ready": true,
+      "clips": [
+        {
+          "id": "clip_e56fb340aba0692d",
+          "media": {
+            "type": "video",
+            "url": "https://raw.githubusercontent.com/nenhang/phyedit-human-study/2ea9d7518b263d783ac878b2545b7ab93e26b840/clip_e56fb340aba0692d.mp4"
+          },
+          "sha256": "ba114f1a749d01066be993388f2b0abbdb4106ed2b50c37236288341c47d48c7",
+          "duration_seconds": 352.5
+        },
+        {
+          "id": "clip_0c2c1b07438fa56c",
+          "media": {
+            "type": "video",
+            "url": "https://raw.githubusercontent.com/nenhang/phyedit-human-study/2ea9d7518b263d783ac878b2545b7ab93e26b840/clip_0c2c1b07438fa56c.mp4"
+          },
+          "sha256": "a486bea41e1854aafcf36d690a8d4b5d6f6f1d39687b42684823b4b1993ed7ce",
+          "duration_seconds": 359.64
+        }
+      ],
+      "fingerprint": "a96e53ef42f71b35a37528071b0dd6db9564695579e7b0a1bbd9378f9450d13b"
+    },
+    {
+      "id": "Q11",
+      "revision": 1,
+      "title": "Tim Cook 多机位访谈",
+      "instruction": "用提供的多机位访谈和产品辅助画面剪一段约 6–8 分钟的专题。以设计和摄影为主线，从发布新品、库克的摄影经历推进到 iPhone Air 的设计与 iPhone 17 的摄影功能，最后收在对移动摄影未来的完整看法。以访谈为骨架，保留问题、回答和必要限定，用有动机的机位变化和相关辅助画面支撑内容。",
+      "instruction_summary": "用提供的多机位访谈和产品辅助画面剪一段约 6–8 分钟的专题。",
+      "instruction_language": "zh-CN",
+      "instruction_note": "总体偏好必填。四项分数可选填，空白不按 0 分处理。",
+      "ready": true,
+      "clips": [
+        {
+          "id": "clip_f605c5d736b48722",
+          "media": {
+            "type": "video",
+            "url": "https://raw.githubusercontent.com/nenhang/phyedit-human-study/2ea9d7518b263d783ac878b2545b7ab93e26b840/clip_f605c5d736b48722.mp4"
+          },
+          "sha256": "31ceb8e098dff90bcd0a5b5e76e5bdaaca6c12b837109c9efe795ac525b8aa2e",
+          "duration_seconds": 479.167
+        },
+        {
+          "id": "clip_19764cec2762ee01",
+          "media": {
+            "type": "video",
+            "url": "https://raw.githubusercontent.com/nenhang/phyedit-human-study/2ea9d7518b263d783ac878b2545b7ab93e26b840/clip_19764cec2762ee01.mp4"
+          },
+          "sha256": "8b53982ae11a5eb4e85a944209d5499d9b308332187b3fda8ae7a1d8ddd487e8",
+          "duration_seconds": 474.433
+        }
+      ],
+      "fingerprint": "2ad1d28665fa9aadc261b40c1ba6ac0cae29090be9242b3e115538e03ad47281"
+    },
+    {
+      "id": "Q12",
+      "revision": 1,
+      "title": "《星际穿越》亲情混剪",
+      "instruction": "把《星际穿越》剪成约 4 分钟的亲情混剪。以 Cooper 和 Murph 的关系串起出发、分离、时间代价、跨时间沟通与重逢，让关键因果从剪辑中看得懂。让提供的音乐尽早参与推进，并照顾重要对白和环境声。",
+      "instruction_summary": "把《星际穿越》剪成约 4 分钟的亲情混剪。",
+      "instruction_language": "zh-CN",
+      "instruction_note": "总体偏好必填。四项分数可选填，空白不按 0 分处理。",
+      "ready": true,
+      "clips": [
+        {
+          "id": "clip_aa9135cf023f4716",
+          "media": {
+            "type": "video",
+            "url": "https://raw.githubusercontent.com/nenhang/phyedit-human-study/2ea9d7518b263d783ac878b2545b7ab93e26b840/clip_aa9135cf023f4716.mp4"
+          },
+          "sha256": "1f8d1d75d5020b57dd95ed3b83ec5905f2e634a5295b374e89739480a9e75c50",
+          "duration_seconds": 247.8
+        },
+        {
+          "id": "clip_d3778eaec305c665",
+          "media": {
+            "type": "video",
+            "url": "https://raw.githubusercontent.com/nenhang/phyedit-human-study/2ea9d7518b263d783ac878b2545b7ab93e26b840/clip_d3778eaec305c665.mp4"
+          },
+          "sha256": "146b1a23c648a8582b57919da2dfcde6a6a900e5852d325844ad5bb58a0aca0a",
+          "duration_seconds": 246.709
+        }
+      ],
+      "fingerprint": "5380166e7b14de5af3daa918e2df9fc74050e76f18c8cee4cdd855e370e2cacf"
+    },
+    {
+      "id": "Q13",
+      "revision": 1,
+      "title": "《奥本海默》戏剧混剪",
+      "instruction": "用提供的电影素材剪一段约 2–3 分钟、可以独立看懂的戏剧混剪。让前段从对白和原声建立情境，后段在画面和情绪上逐步升级。用提供的两段音乐分别支持两部分，安排自然的交接，并为关键对白留出空间。",
+      "instruction_summary": "用提供的电影素材剪一段约 2–3 分钟、可以独立看懂的戏剧混剪。",
+      "instruction_language": "zh-CN",
+      "instruction_note": "总体偏好必填。四项分数可选填，空白不按 0 分处理。",
+      "ready": true,
+      "clips": [
+        {
+          "id": "clip_ca29d69fad49f5b6",
+          "media": {
+            "type": "video",
+            "url": "https://raw.githubusercontent.com/nenhang/phyedit-human-study/2ea9d7518b263d783ac878b2545b7ab93e26b840/clip_ca29d69fad49f5b6.mp4"
+          },
+          "sha256": "641eebea6c29770ec24f9030d129a4375b18c545d288c17f471ad5313c58071c",
+          "duration_seconds": 176.467
+        },
+        {
+          "id": "clip_ea798f8dd731f76c",
+          "media": {
+            "type": "video",
+            "url": "https://raw.githubusercontent.com/nenhang/phyedit-human-study/2ea9d7518b263d783ac878b2545b7ab93e26b840/clip_ea798f8dd731f76c.mp4"
+          },
+          "sha256": "4dd14176d3cc91fbfd1de23bab63907a71c58126c5943df877ba3cec4d2e22c0",
+          "duration_seconds": 166.271
+        }
+      ],
+      "fingerprint": "6d86e40d84a1c93ef0b2422c80916610c43745e8b770863f7b373474318f14a5"
+    },
+    {
+      "id": "Q14",
+      "revision": 1,
+      "title": "《爆裂鼓手》人物混剪",
+      "instruction": "把电影素材剪成约 3 分半至 4 分钟的角色混剪。围绕年轻鼓手承受的压力，通过演奏、冲突、反应和释放推进，保留重要对白与音乐的连续性。选择性使用配乐，保持对白清楚。采用约 2.40:1 的宽银幕画面，保留原构图。",
+      "instruction_summary": "把电影素材剪成约 3 分半至 4 分钟的角色混剪。",
+      "instruction_language": "zh-CN",
+      "instruction_note": "总体偏好必填。四项分数可选填，空白不按 0 分处理。",
+      "ready": true,
+      "clips": [
+        {
+          "id": "clip_76785b91624281ad",
+          "media": {
+            "type": "video",
+            "url": "https://raw.githubusercontent.com/nenhang/phyedit-human-study/2ea9d7518b263d783ac878b2545b7ab93e26b840/clip_76785b91624281ad.mp4"
+          },
+          "sha256": "714807763752c79c136a1ba065a3f7e7d05391f2c76661d8293b1ad218c83ea5",
+          "duration_seconds": 215.6
+        },
+        {
+          "id": "clip_e743bd2bbf21d8b3",
+          "media": {
+            "type": "video",
+            "url": "https://raw.githubusercontent.com/nenhang/phyedit-human-study/2ea9d7518b263d783ac878b2545b7ab93e26b840/clip_e743bd2bbf21d8b3.mp4"
+          },
+          "sha256": "25b81c28c7ec850e3784168f74af4f7a4c2a6142e9a33d81db679de06b05379d",
+          "duration_seconds": 233.15
+        }
+      ],
+      "fingerprint": "905b2350884107faee8ab9cb62c7fc8518b7a58c9abe88ceb65096e9693048b2"
+    },
+    {
+      "id": "Q15",
+      "revision": 1,
+      "title": "《疯狂动物城》预告片",
+      "instruction": "用提供的素材剪一段约 2 分半至 3 分钟的院线预告。交代兔子警官 Judy 的志向和挫折，接到有时限的失踪案，再用她与 Nick 的合作推进调查、追逐和动作段，最后用一个笑点收束。让提供的音乐分段进出，为对白和情节升级留出空间。",
+      "instruction_summary": "用提供的素材剪一段约 2 分半至 3 分钟的院线预告。",
+      "instruction_language": "zh-CN",
+      "instruction_note": "总体偏好必填。四项分数可选填，空白不按 0 分处理。",
+      "ready": true,
+      "clips": [
+        {
+          "id": "clip_02fa8879f90750ae",
+          "media": {
+            "type": "video",
+            "url": "https://raw.githubusercontent.com/nenhang/phyedit-human-study/2ea9d7518b263d783ac878b2545b7ab93e26b840/clip_02fa8879f90750ae.mp4"
+          },
+          "sha256": "becf9c2c02a413f38955311aec18f4f12c77b03037f017da203d828abd0dd07e",
+          "duration_seconds": 145.0
+        },
+        {
+          "id": "clip_8f9501a7428d0f8a",
+          "media": {
+            "type": "video",
+            "url": "https://raw.githubusercontent.com/nenhang/phyedit-human-study/2ea9d7518b263d783ac878b2545b7ab93e26b840/clip_8f9501a7428d0f8a.mp4"
+          },
+          "sha256": "13c7e87310a96908ce2c1de6f4bb9955262a3e0d62ead3845f746145ab00f242",
+          "duration_seconds": 178.125
+        }
+      ],
+      "fingerprint": "40191e46dc3450f966abce8e5433152ac96e8fc06912fb5b847191909321e6c4"
+    },
+    {
+      "id": "Q16",
+      "revision": 1,
+      "title": "《爱乐之城》关系混剪",
+      "instruction": "把提供的电影素材剪成一段关系主题混剪。通过对白、音乐和有目的的画面呼应建立情感推进，选择相关的片段和音乐转折，避免循环已经结束的短音乐或遮盖重要对白。只使用允许的素材。",
+      "instruction_summary": "把提供的电影素材剪成一段关系主题混剪。",
+      "instruction_language": "zh-CN",
+      "instruction_note": "总体偏好必填。四项分数可选填，空白不按 0 分处理。",
+      "ready": true,
+      "clips": [
+        {
+          "id": "clip_b6ba193e8175dc7c",
+          "media": {
+            "type": "video",
+            "url": "https://raw.githubusercontent.com/nenhang/phyedit-human-study/2ea9d7518b263d783ac878b2545b7ab93e26b840/clip_b6ba193e8175dc7c.mp4"
+          },
+          "sha256": "6cd628636346cda75eda55d86590e1fbd5fff2916461e666bddfe6dd08f62ef7",
+          "duration_seconds": 146.534
+        },
+        {
+          "id": "clip_56e7f54a34a54e62",
+          "media": {
+            "type": "video",
+            "url": "https://raw.githubusercontent.com/nenhang/phyedit-human-study/2ea9d7518b263d783ac878b2545b7ab93e26b840/clip_56e7f54a34a54e62.mp4"
+          },
+          "sha256": "d7ead9876098a4ac96c50c1d5e096eb4662c91542de965fee87903f6b462663a",
+          "duration_seconds": 170.417
+        }
+      ],
+      "fingerprint": "74223ee4a6a7b84d86d04455c6e89783e6f6eced6440eb84e582da1aea4854df"
+    }
+  ]
+}
